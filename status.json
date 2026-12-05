@@ -1,6 +1,6 @@
 {
   "not_money": true,
-  "updated": "2026-12-05T09:26:13Z",
+  "updated": "2026-12-05T18:18:48Z",
   "anchors": [
     "143.110.255.205",
     "178.62.236.102"
@@ -25,117 +25,117 @@
       "online": true,
       "money": false,
       "reachable_anchors": 2,
-      "height": 331480,
-      "tip": "1e967030a9eb1e4c050a47962041ec802ba66a2afb8aba19d39c976ba272cc6a",
+      "height": 332537,
+      "tip": "3d624a53bbb43687ff6db44cff7b8dce453082572127ae5140f8d7e5060412fd",
       "recent": [
         {
-          "height": 331480,
-          "hash": "1e967030a9eb1e4c050a47962041ec802ba66a2afb8aba19d39c976ba272cc6a",
-          "time": 1796462643,
+          "height": 332537,
+          "hash": "3d624a53bbb43687ff6db44cff7b8dce453082572127ae5140f8d7e5060412fd",
+          "time": 1796494570,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331479,
-          "hash": "6a8139d61b99adad373a1586ce965b55e6ea324a2dce64dad20f6e30a9169242",
-          "time": 1796462613,
+          "height": 332536,
+          "hash": "739957152b32b76383b07676650bfd091fa8135a9ff07f41b6e63f48932eb333",
+          "time": 1796494540,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331478,
-          "hash": "7c4c1267360f8e2a707b384b5c47c184cc68633a10a64896107112b49c4387ed",
-          "time": 1796462582,
+          "height": 332535,
+          "hash": "096df836c8f335b2bb157ed9e56eb23daed401fd3429713ce14147f10d66f7a1",
+          "time": 1796494509,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331477,
-          "hash": "437969f495f538c61543fe6ddae99fe986928301010a4474a674fad941f62320",
-          "time": 1796462552,
+          "height": 332534,
+          "hash": "2a0882728ddf222e37227909f709b4fa68172467a7efe053454b60685462d3b3",
+          "time": 1796494479,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331476,
-          "hash": "7280f0ba82476869961aad6c4934712e8c18443ac6cb81b26358e8b45310c69b",
-          "time": 1796462522,
+          "height": 332533,
+          "hash": "4e6742ea116a4881df5fb175bb7bd872044af41bc1108e1778e746fa2c37f45b",
+          "time": 1796494449,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331475,
-          "hash": "6ce4bb925e460cffb60a866bd126865d96b7e1ae37dfc3e4d47d0f9233273cc7",
-          "time": 1796462491,
+          "height": 332532,
+          "hash": "2b56da2023d424567ffd2100702ef2e7538b1fc54e58506591244404a2e2c040",
+          "time": 1796494419,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331474,
-          "hash": "364b4c4cbac24fc60b005aadf11a66ae98731bc5f8c7d6fb08b138d2e4522c90",
-          "time": 1796462461,
+          "height": 332531,
+          "hash": "00cdca20a99e1d2d2631cc02071ae136560e8a6285d13208e72001f7c080e2de",
+          "time": 1796494388,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331473,
-          "hash": "1a73d9824bbde37890e9da1ccfe25a34577d9f38d1da91dbce98b600256efbcc",
-          "time": 1796462431,
+          "height": 332530,
+          "hash": "56b0ca5178e67c436642f4f148270af8a723adda5e2c9c49daea33ce7b740f13",
+          "time": 1796494358,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331472,
-          "hash": "10a69f3bd9a5d3532d114d99b43f40b023cc10b51200f3665097482b5774b0c8",
-          "time": 1796462400,
+          "height": 332529,
+          "hash": "2a5fbe673869b5a35aa7cbec5f48498974e4510b6773c48ca8bf8440ab0a0136",
+          "time": 1796494328,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331471,
-          "hash": "6f993431bee03c91ca2377fdb936b3cde167d1fedce1bbaaa7fdf3be46ac4795",
-          "time": 1796462370,
+          "height": 332528,
+          "hash": "7837d5baf88be2408dbb73b802dc6184903b6cfdfb515e8d734e0262263800a8",
+          "time": 1796494297,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331470,
-          "hash": "78a4cdea0f752c3d1676b29658aaa4d235f921ec9f5f445b7a7967408f359f8e",
-          "time": 1796462340,
+          "height": 332527,
+          "hash": "656093f02482ed33cd0148d5bde99c5e85c357fca150b2ef8d1d922e7fdef427",
+          "time": 1796494267,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331469,
-          "hash": "16ba52c99149bf0fdd551859a7ee0f1d404d26ae25aa8f0f2be0f1d1836cc640",
-          "time": 1796462310,
+          "height": 332526,
+          "hash": "2c2a468283c823b523de1c08044aee463e079ec64d14955a1df5d467597535a4",
+          "time": 1796494237,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331468,
-          "hash": "3b3f3b0a87f5883035588aeff0fd0d2940f5011a840ec4052d3fc75f1ad493d5",
-          "time": 1796462279,
+          "height": 332525,
+          "hash": "7c081b4b5cf5ff552d4683583a9901bd98e2830ec8be4d6acc8273273b83699c",
+          "time": 1796494207,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331467,
-          "hash": "4df9913b605e022a627e0308dfbcfe107d9ea45eb9f81b092d1ec587c066da2a",
-          "time": 1796462249,
+          "height": 332524,
+          "hash": "52eed9184e03255d3ff4cbf8ef3eb586725a105f5f475dac8e128fc5f71bc1b7",
+          "time": 1796494177,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 331466,
-          "hash": "42dd1f924f4c6facbef1a348796499ea156faff2c0f296325a64402b86772fa1",
-          "time": 1796462219,
+          "height": 332523,
+          "hash": "1aaff394b8ae254eb03eff61716cde46e0b055ec9f5643df1fc3f4f088d1f888",
+          "time": 1796494146,
           "ntx": 1,
           "bytes": 212
         }
       ],
-      "height_seen": 331480,
-      "height_advanced_at": "2026-12-05T09:26:13Z"
+      "height_seen": 332537,
+      "height_advanced_at": "2026-12-05T18:18:48Z"
     },
     "nov08x": {
       "chain": "nov08x",
@@ -156,117 +156,117 @@
       "online": true,
       "money": false,
       "reachable_anchors": 2,
-      "height": 245584,
-      "tip": "00000c27c0a748aec89f9d560ea60bdc52dc834703b24571389df2ca85633bee",
+      "height": 246367,
+      "tip": "00000ca971a207cdb5fbc876440e4ec5a02c6f971bc82e7489235c46918bc254",
       "recent": [
         {
-          "height": 245584,
-          "hash": "00000c27c0a748aec89f9d560ea60bdc52dc834703b24571389df2ca85633bee",
-          "time": 1796462664,
+          "height": 246367,
+          "hash": "00000ca971a207cdb5fbc876440e4ec5a02c6f971bc82e7489235c46918bc254",
+          "time": 1796494599,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245583,
-          "hash": "00000df0ad7be68eb059164ee2ec0561f6abd205bf00127d0a55eb5eb51e779c",
-          "time": 1796462633,
+          "height": 246366,
+          "hash": "00000e15ab10a54d85d1edaff9a41bdd4b1aa9c07f2997dd93853f4f2bf5d65e",
+          "time": 1796494566,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245582,
-          "hash": "00000c37c12e5ad0f38b9a015deb1836ae3d724b8aa24fff8798c5e4a127b8d9",
-          "time": 1796462556,
+          "height": 246365,
+          "hash": "00000771587bf448f8580a906492f82a655457b146e401aca06b1ddef72fc200",
+          "time": 1796494535,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245581,
-          "hash": "00000b99251a51b99d51088f41ef2f93067ac6127aa949ef9e096a0837097fa5",
-          "time": 1796462516,
+          "height": 246364,
+          "hash": "00000f435a8dfb5a113f75951fdf6c04a51724f9e7090f2d303c564aa36c2c39",
+          "time": 1796494468,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245580,
-          "hash": "00000c4fbfeb2e2556741390bd6b1480333e88b86590feb70aa1cf6df51758cc",
-          "time": 1796462478,
+          "height": 246363,
+          "hash": "000007d137759f134090e6b78ffeda91775ec2a1cf39ea67dfd753b10c297503",
+          "time": 1796494427,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245579,
-          "hash": "0000049b8c49bd51de316f83abe0fee356dc5fa3a0bcf8c4d8b63e9323998302",
-          "time": 1796462392,
+          "height": 246362,
+          "hash": "00000893e6a729ad2451aab17740980d594a6ca9765b36dd512c4e26081811c0",
+          "time": 1796494388,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245578,
-          "hash": "000009d5e6db1d7448a34a8eda63ade73e6403e602c3b7dc9e7f2a4bc847c3e4",
-          "time": 1796462354,
+          "height": 246361,
+          "hash": "00000d7d187d5de3e802e9cef38fdf4d7df5580244b7e029ac2f157bb94d0e2c",
+          "time": 1796494348,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245577,
-          "hash": "00000ea35099fcd971e7a0ab7a7bbbaea7c06302e7e5c63df3e500b9cb035b0b",
-          "time": 1796462312,
+          "height": 246360,
+          "hash": "0000036287ca6775578f633955f927433c936b65000d878bb270d9d15fda700d",
+          "time": 1796494287,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245576,
-          "hash": "000003d06564cdb95f38161dea5e7f5929ba4f4eec64984f251f8ba35d9f2573",
-          "time": 1796462278,
+          "height": 246359,
+          "hash": "000006faf62b12a324a9731f9b030bf99dad2fe5f36cf8cbcf29477b5e1b94b9",
+          "time": 1796494242,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245575,
-          "hash": "00000dd6321d950eed387b2adf196a6498d326cfc2fd04075c119ebf8634e731",
-          "time": 1796462242,
+          "height": 246358,
+          "hash": "000009d08bff0fb49e8b05f64645a6bbbffcdcc2807fb94bd8154ab0ec2abec5",
+          "time": 1796494209,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245574,
-          "hash": "0000037391d0830b6d1980e61c6965ba23d667a9f064dea1d9670047bd55aed1",
-          "time": 1796462197,
+          "height": 246357,
+          "hash": "00000ff2bdd2a6f121e4faac09e26cc8b8e1b2287362133d48c46d7a1661e18e",
+          "time": 1796494169,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245573,
-          "hash": "00000acc59e991411a6aea97a588e98160c5e0a24aacd06d19961718542e7e2a",
-          "time": 1796462162,
+          "height": 246356,
+          "hash": "0000069a27cd37a2145eeab28dce561ae11c32475c4a29e65202a6358a33ab23",
+          "time": 1796494133,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245572,
-          "hash": "00000d09fb817a31c8120875f57ea4cb695177d494c381578aaace34e7fffb56",
-          "time": 1796462130,
+          "height": 246355,
+          "hash": "000006c9250fa9e5e8e370021a01791f8323e27c5111144b2622ec7835101a1f",
+          "time": 1796494099,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245571,
-          "hash": "0000041a2debb798c8a49c4d62548b152529300e8b1f58ed70caab3fb4ac3d80",
-          "time": 1796462096,
+          "height": 246354,
+          "hash": "0000056562da24bdd0805c7583ab69e70b22b4dbeabba4ebfd80f5f8de533fee",
+          "time": 1796494062,
           "ntx": 1,
           "bytes": 212
         },
         {
-          "height": 245570,
-          "hash": "00000d54709605238f75a883f2f7f199f8d125361b50c8d27bfa7595183c3aab",
-          "time": 1796462064,
+          "height": 246353,
+          "hash": "0000072a219ac26a28f7bffc11f0183afe8b1c2089f286d850903990acf3083c",
+          "time": 1796494029,
           "ntx": 1,
           "bytes": 212
         }
       ],
-      "height_seen": 245584,
-      "height_advanced_at": "2026-12-05T09:26:13Z"
+      "height_seen": 246367,
+      "height_advanced_at": "2026-12-05T18:18:48Z"
     },
     "bitcoin": {
       "chain": "bitcoin",
