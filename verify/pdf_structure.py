@@ -4,7 +4,7 @@ These fields record structural observations used in the whitepaper comparisons:
 
   PDF version / linearization / /ObjStm / /XRef   -> era and generation of the producing tool
   /ID[0] == /ID[1]                                -> byte equality of the last hex file ID pair found
-  objects                                       -> indirect object headers at the start of raw lines
+  objects                                         -> indirect object headers at the start of raw lines
   embedded font subset prefixes, IN ORDER         -> same application, same font environment,
                                                      same document lineage
 
