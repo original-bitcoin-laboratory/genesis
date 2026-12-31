@@ -11,6 +11,7 @@
 #   sudo apt-get install -y gcc-mingw-w64-i686 g++-mingw-w64-i686 make perl
 # Needs the R0-verified archive extracted at ../../extracted/. NOT money.
 set -euo pipefail
+unset CDPATH  # with CDPATH set, cd can print the directory or resolve a relative path elsewhere
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SRC="$HERE/../../extracted/bitcoin/src"

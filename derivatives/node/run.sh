@@ -2,6 +2,7 @@
 # Build and run the headless v0.1 consensus ports. Requires C++17 + OpenSSL.
 # MSYS2/MinGW: export GXX=/c/msys64/mingw64/bin/g++ and put mingw64/bin on PATH.
 set -euo pipefail
+unset CDPATH  # with CDPATH set, cd can print the directory or resolve a relative path elsewhere
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; cd "$HERE"
 GXX="${GXX:-g++}"
 # The ports link OpenSSL (BIGNUM, EC, SHA). On Debian/Ubuntu: sudo apt-get install libssl-dev; a missing

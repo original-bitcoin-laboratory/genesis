@@ -2,6 +2,7 @@
 # Build the C++/OpenSSL SignatureHash port, run it and the Python MODEL over the
 # same fixed transaction, and diff the 32-byte digests for every nIn x SIGHASH type.
 set -euo pipefail
+unset CDPATH  # with CDPATH set, cd can print the directory or resolve a relative path elsewhere
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$HERE"
 GXX="${GXX:-g++}"

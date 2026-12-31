@@ -10,6 +10,7 @@
 # and the R0-verified archive extracted at ../../extracted/ (that tree is
 # .gitignored; regenerate it from the verified .tgz if absent). NOT money.
 set -u
+unset CDPATH  # with CDPATH set, cd can print the directory or resolve a relative path elsewhere
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SRC="$HERE/../../extracted/bitcoin/src"
 OUT="$HERE/build"; mkdir -p "$OUT"

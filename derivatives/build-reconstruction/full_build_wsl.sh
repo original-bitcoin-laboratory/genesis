@@ -17,6 +17,7 @@
 # Needs the R0-verified archive extracted at ../../extracted/. NOT money. This rebuilds the client
 # FROM SOURCE; the released bitcoin.exe (sha256 fbcac071...) remains the JAN09-EXECUTED oracle.
 set -euo pipefail
+unset CDPATH  # with CDPATH set, cd can print the directory or resolve a relative path elsewhere
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # Defaults to the R0-verified January 2009 tree. Override SRC to build a derived chain from the

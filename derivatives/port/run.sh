@@ -3,6 +3,7 @@
 # corpus, and diff the two. Requires a C++17 compiler + OpenSSL (libcrypto).
 # On MSYS2/MinGW: export GXX=/c/msys64/mingw64/bin/g++ and put mingw64/bin on PATH.
 set -euo pipefail
+unset CDPATH  # with CDPATH set, cd can print the directory or resolve a relative path elsewhere
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$HERE"
 GXX="${GXX:-g++}"

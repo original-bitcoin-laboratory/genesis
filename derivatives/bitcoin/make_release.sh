@@ -4,6 +4,7 @@
 #
 # Run:  bash make_release.sh          (after make_chain.py and the build)
 set -euo pipefail
+unset CDPATH  # with CDPATH set, cd can print the directory or resolve a relative path elsewhere
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # ORIG, SRC and PROVENANCE are overridable for the v0.1.3 base (from v0.1.6):

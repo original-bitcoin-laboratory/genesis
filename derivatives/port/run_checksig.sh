@@ -3,6 +3,7 @@
 # it generates keys, signs the demo tx, self-checks, and writes scenario.txt; then
 # the Python MODEL interpreter independently verifies those signed scenarios.
 set -euo pipefail
+unset CDPATH  # with CDPATH set, cd can print the directory or resolve a relative path elsewhere
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$HERE"
 GXX="${GXX:-g++}"
