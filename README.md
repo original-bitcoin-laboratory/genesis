@@ -234,7 +234,7 @@ derivatives/  all modified / instrumented / modernized code
 
 ## License
 
-MIT © 2026 parthod0x — the licence applies to new laboratory material only; historical artifacts
+MIT © 2026–2027 parthod0x — the licence applies to new laboratory material only; historical artifacts
 retain their original notices and licences, and the original Bitcoin source retains Satoshi Nakamoto's.
 See `LICENSE` for the named copyright holder.
 
